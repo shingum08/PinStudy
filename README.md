@@ -13,7 +13,8 @@ CanAG(디자인 창고 프로젝트)에서 핀1 "NO SIGNAL"을 학습하며(2026
 
 ## 쓰는 법
 - Claude에 스킬로 넣을 때는 `pin-study` 폴더를 통째로 씁니다(폴더 안 `SKILL.md`가 스킬 본문). 저장(업로드)이 되는지는 쓰는 앱과 조직 설정에 따라 다릅니다.
-- 스킬이 부르는 도구(`postercmp.py`, `brushfx.py`, `brushtitle.py`, `lettercmp.py`, `crayon.py`, `setup-tools.ps1` 등)는 CanAG 저장소(`shingum08/CanAG`)에 있습니다.
+- 이 저장소는 CanAG 스킬 모음(`shingum08/CanAG`의 `skills/pin-study`)에서 스킬 내용만 옮긴 사본입니다. 작업과 수정은 CanAG에서 하고, 바뀌면 여기에 복사합니다.
+- 스킬이 부르는 도구(`postercmp.py`, `brushfx.py`, `brushtitle.py`, `lettercmp.py`, `crayon.py`, `setup-tools.ps1` 등)는 CanAG 저장소에 있습니다.
 - 새 핀을 학습할 때마다 `feedback-rules.md`에 규칙을 더해 갑니다.
 
 ## 지킬 것
